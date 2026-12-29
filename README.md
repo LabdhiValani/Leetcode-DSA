@@ -19,6 +19,7 @@
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [2235-add-two-integers](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2413-smallest-even-multiple/) | Easy |
+| [2469-convert-the-temperature](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2469-convert-the-temperature/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [3870-count-commas-in-range](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/3871-count-commas-in-range-ii/) | Medium |

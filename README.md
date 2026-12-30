@@ -53,6 +53,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -93,6 +94,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1108-defanging-an-ip-address](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [3136-valid-word](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/3136-valid-word/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -156,6 +158,7 @@
 | [0258-add-digits](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/0657-robot-return-to-origin/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/LabdhiValani/Leetcode-DSA/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
